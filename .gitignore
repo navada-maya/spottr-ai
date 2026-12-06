@@ -1,0 +1,12 @@
+.venv/
+.env
+data/*
+!data/.gitkeep
+logs/
+output/
+models/*.task
+test_videos/
+__pycache__/
+*.pyc
+*.mp4
+*.mov
