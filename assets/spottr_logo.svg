@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <radialGradient id="bg" cx="35%" cy="25%" r="90%">
+      <stop offset="0" stop-color="#1d2b44"/><stop offset="1" stop-color="#070b14"/>
+    </radialGradient>
+    <linearGradient id="hot" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffb21e"/><stop offset="0.55" stop-color="#ff5a36"/><stop offset="1" stop-color="#e8236f"/>
+    </linearGradient>
+    <linearGradient id="cy" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#3ee8ff"/><stop offset="1" stop-color="#5b8cff"/>
+    </linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="10" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#bg)"/>
+  <!-- motion rings -->
+  <circle cx="512" cy="512" r="400" fill="none" stroke="#ffffff" stroke-opacity="0.05" stroke-width="40"/>
+  <circle cx="512" cy="512" r="330" fill="none" stroke="url(#hot)" stroke-opacity="0.18" stroke-width="6"/>
+
+  <!-- bar path trail (cyan, dashed curve rising) -->
+  <path d="M512 840 C 470 700, 560 560, 512 300" fill="none" stroke="url(#cy)" stroke-width="16" stroke-linecap="round" stroke-dasharray="2 34" filter="url(#glow)"/>
+
+  <!-- barbell -->
+  <g filter="url(#glow)">
+    <rect x="150" y="282" width="724" height="36" rx="18" fill="#f4f6fb"/>
+    <rect x="196" y="190" width="70" height="220" rx="22" fill="url(#hot)"/>
+    <rect x="276" y="222" width="48" height="156" rx="16" fill="url(#hot)"/>
+    <rect x="758" y="190" width="70" height="220" rx="22" fill="url(#hot)"/>
+    <rect x="700" y="222" width="48" height="156" rx="16" fill="url(#hot)"/>
+  </g>
+
+  <!-- skeleton: arms up holding bar, deep squat stance -->
+  <g stroke="#f4f6fb" stroke-width="30" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <polyline points="410,300 440,430 512,470"/>
+    <polyline points="614,300 584,430 512,470"/>
+    <line x1="512" y1="470" x2="512" y2="610"/>
+    <polyline points="512,610 400,650 430,800"/>
+    <polyline points="512,610 624,650 594,800"/>
+  </g>
+  <circle cx="512" cy="408" r="46" fill="#f4f6fb"/>
+
+  <!-- knee angle arc + joint dots -->
+  <path d="M 480 621 A 85 85 0 0 1 417 733" fill="none" stroke="url(#cy)" stroke-width="12" stroke-linecap="round"/>
+  <g fill="#3ee8ff" filter="url(#glow)">
+    <circle cx="512" cy="470" r="17"/><circle cx="512" cy="610" r="17"/>
+    <circle cx="400" cy="650" r="17"/><circle cx="624" cy="650" r="17"/>
+    <circle cx="440" cy="430" r="15"/><circle cx="584" cy="430" r="15"/>
+  </g>
+</svg>
